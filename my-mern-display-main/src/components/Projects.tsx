@@ -79,6 +79,31 @@ const projects: Project[] = [
     github: "https://github.com/mubilal349/FleetFlow",
   },
   {
+    title: "NOVA",
+    featured: true,
+    categories: ["Full-Stack"],
+    description:
+      "A modern e-commerce platform that allows users to explore and shop for products, browse categories, view product details, manage shopping carts, and enjoy a seamless shopping experience through a responsive interface. Built with React.js, featuring product management, dynamic product listings, and an intuitive user-friendly design.",
+    tech: [
+      "React",
+      "JavaScript",
+      "React Router",
+      "CSS3",
+      "Context API",
+      "Axios",
+      "REST API",
+      "Lucide React",
+      "Local Storage",
+      "Admin Dashboard",
+      "Product Management",
+      "Responsive Design",
+    ],
+    image: ["../Images/Nova-homepage.png", "../Images/Nova-admin.png"],
+    demo: "https://silver-chebakia-4f0981.netlify.app/",
+    github:
+      "https://github.com/mubilal349/Datheon_Full_Stack_Web_Development_Internship",
+  },
+  {
     title: "RouteMate",
     featured: true,
     categories: ["Frontend"],
@@ -161,6 +186,34 @@ const projects: Project[] = [
     ],
     demo: "https://cerulean-wisp-572a51.netlify.app/",
     github: "https://github.com/mubilal349/InvoiceFlow",
+  },
+  {
+    title: "Dynamic Task Manager",
+    featured: true,
+    categories: ["Full-Stack"],
+    description:
+      "A modern Dynamic Task Management System that allows users to create, assign, organize, and track tasks, manage projects, monitor progress, set priorities and deadlines, and access an interactive admin dashboard with authentication and role-based access control through a responsive interface.",
+    tech: [
+      "React",
+      "JavaScript",
+      "React Router",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT Authentication",
+      "REST API",
+      "Axios",
+      "Context API",
+      "CSS3",
+      "Responsive Design",
+    ],
+    image: [
+      "../Images/TaskFlow-userDashboard.png",
+      "../Images/TaskFlow-adminDashboard.png",
+    ],
+    demo: "https://serene-medovik-a31a05.netlify.app/",
+    github:
+      "https://github.com/mubilal349/Datheon_Full_Stack_Web_Development_Internship",
   },
   {
     title: "SecureHub",

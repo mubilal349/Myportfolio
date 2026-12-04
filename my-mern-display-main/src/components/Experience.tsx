@@ -56,6 +56,26 @@ const VISIBLE_ACHIEVEMENTS = 3;
 // Newest first, so the timeline reads from the latest role down.
 const experiences: Experience[] = [
   {
+    id: 6,
+    company: "DATHEON",
+    position: "Full Stack Web Development Intern",
+    location: "Remote",
+    duration: "Dec 2026 - Dec 2026",
+    type: "Internship",
+    description:
+      "Completed a Full Stack Web Development Internship focused on developing responsive and interactive web applications using React.js, JavaScript, and modern web technologies, with the ability to work across both frontend and backend development.",
+    achievements: [
+      "Completed front-end development internship training",
+      "Built responsive user interfaces using React.js",
+      "Implemented interactive functionality using JavaScript",
+      "Developed reusable UI components with React",
+      "Received an internship completion certificate",
+    ],
+    technologies: ["React", "CSS", "JavaScript"],
+    icon: Code2,
+    certificate: "/Images/certificates/Datheon-Certificate.png",
+  },
+  {
     id: 5,
     company: "WebEra Solutions",
     position: "Front-End Developer Intern",
